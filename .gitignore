@@ -1,0 +1,12 @@
+# Unreal rebuilds these automatically - don't upload them
+Binaries/
+DerivedDataCache/
+Intermediate/
+Saved/
+Build/
+.vs/
+*.sln
+*.suo
+*.VC.db
+*.opensdf
+*.sdf
